@@ -11,6 +11,7 @@ import {registerRigClips} from "./cinema-rig.mjs";
 import {initMaterialLab} from "./material-lab.mjs";
 import {initCharacterForge} from "./character-forge.mjs";
 import {initShapeDnaLab} from "./shape-dna-studio.mjs";
+import {initHadwigerCoverLab} from "./hadwiger-cover-studio.mjs";
 import {initStudioMobileUX} from "./mobile-studio-ux.mjs";
 import {initMobileStudioComfort} from "./mobile-studio-comfort.mjs";
 import {initLocalImageTo3D} from "./image-to-3d-client.mjs";
@@ -605,6 +606,7 @@ renderWorld=initRenderWorld({scene,renderer,camera,orbit,transform,root,grid,axe
 materialLab=initMaterialLab({getSelected:()=>selected,notify,pushHistory,dirty,refreshTree,updateInspector});
 initCharacterForge({root,select,pushHistory,refreshTree,updateStats,fitScene,dirty,notify});
 initShapeDnaLab({root,getSelected:()=>selected,notify,pushHistory,dirty,refreshTree,updateStats,updateInspector});
+initHadwigerCoverLab({root,getSelected:()=>selected,select,notify,pushHistory,dirty,refreshTree,updateStats,updateInspector,fitScene});
 initLocalImageTo3D({loadGLB,notify});
 assetVault=initAssetVault({
  loadGLB,
