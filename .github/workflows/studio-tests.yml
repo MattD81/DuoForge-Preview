@@ -63,6 +63,8 @@ jobs:
           node --check workshop/studio/fusion-engine.mjs
           node --check workshop/studio/fusion-lab.mjs
           node --check workshop/studio/studio.mjs
+          node --check workshop/studio/hadwiger-cover-studio.mjs
+          node --test tests/hadwiger-cover.test.mjs
           node --check workshop/studio/asset-vault.mjs
           node --check tests/asset-vault-browser.mjs
           node --test tests/asset-vault.test.mjs
